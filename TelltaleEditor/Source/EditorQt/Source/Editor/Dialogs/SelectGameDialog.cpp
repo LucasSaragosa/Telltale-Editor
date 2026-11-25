@@ -22,7 +22,7 @@
 \
 SelectGameDialog::SelectGameDialog(Application& app, QWidget* parent) : QDialog(parent), _Application(app)
 {
-    setWindowTitle(tr("Select Game"));
+    setWindowTitle(tr("dialog.select_game.title"));
     resize(640, 320);
 
 }

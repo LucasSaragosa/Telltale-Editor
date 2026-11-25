@@ -1,14 +1,20 @@
 #pragma once
 
 #include <QDialog>
+
 #include <Application.hpp>
 #include <TelltaleEditor.hpp>
+
+#include <set>
 
 enum class SelectionStage
 {
     SELECT_LOCATION,
     
 };
+
+class QListWidget;
+class QLineEdit;
 
 class SelectGameDialog : public QDialog 
 {
@@ -28,9 +34,10 @@ private slots:
 private:
 
     SelectionStage _Stage = SelectionStage::SELECT_LOCATION;
-
     GameSnapshot _Snapshot;
-
     Application& _Application;
+    
+    std::set<String> _Locations;
+    QListWidget* _LocationListUI;
 
 };
